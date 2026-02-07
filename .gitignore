@@ -1,0 +1,14 @@
+# Backend
+backend/target/
+*.log
+
+# Frontend
+Hotel-frontend/hotel/node_modules/
+Hotel-frontend/hotel/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
